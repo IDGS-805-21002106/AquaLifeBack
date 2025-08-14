@@ -1,0 +1,698 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\controllers\\valoracionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\controllers\\valoracionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\controllers\\cotizacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\controllers\\cotizacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\controllers\\aquacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\controllers\\aquacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\migrations\\20250814005429_vieja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\migrations\\20250814005429_vieja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\bdaquacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\bdaquacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\valoracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\valoracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\productoinsumodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\productoinsumodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\productoinsumodetalledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\productoinsumodetalledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\productoconinsumosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\productoconinsumosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\productoinsumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\productoinsumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\movimientoinsumodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\movimientoinsumodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\movimientoinsumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\movimientoinsumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\inventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\inventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\insumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\insumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\detalleventadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\detalleventadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\ventadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\ventadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\detallecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\detallecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\cotizacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\cotizacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\producciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\producciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\detallecompradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\detallecompradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\detallecompraconnombredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\detallecompraconnombredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\compradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\compradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\compraconproveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\compraconproveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\models\\dtos\\compracondetallesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\models\\dtos\\compracondetallesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\migrations\\20250807105100_inv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\migrations\\20250807105100_inv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\migrations\\20250807090022_addusuarioidcolumnonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\migrations\\20250807090022_addusuarioidcolumnonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\migrations\\20250807065235_campon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\migrations\\20250807065235_campon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\migrations\\20250726062723_nueva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\migrations\\20250726062723_nueva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\migrations\\20250726202520_prueba1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\migrations\\20250726202520_prueba1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\migrations\\20250807063323_nuevosc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\migrations\\20250807063323_nuevosc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|c:\\users\\jrday\\source\\repos\\aqualifeback\\aqualifeback\\migrations\\20250812181025_nuevatabla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065D5BC5-6C9D-4B81-80BD-54512D0F4EA3}|AquaLifeBack\\AquaLifeBack.csproj|solutionrelative:aqualifeback\\migrations\\20250812181025_nuevatabla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20250814005429_vieja.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250814005429_vieja.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Migrations\\20250814005429_vieja.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250814005429_vieja.cs",
+              "RelativeToolTip": "AquaLifeBack\\Migrations\\20250814005429_vieja.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T00:54:51.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CotizacionController.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Controllers\\CotizacionController.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Controllers\\CotizacionController.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Controllers\\CotizacionController.cs",
+              "RelativeToolTip": "AquaLifeBack\\Controllers\\CotizacionController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:27:32.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AquaController.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Controllers\\AquaController.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Controllers\\AquaController.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Controllers\\AquaController.cs",
+              "RelativeToolTip": "AquaLifeBack\\Controllers\\AquaController.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAwEUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:29:20.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AquaLifeBack\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAEMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:18:30.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValoracionesController.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Controllers\\ValoracionesController.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Controllers\\ValoracionesController.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Controllers\\ValoracionesController.cs",
+              "RelativeToolTip": "AquaLifeBack\\Controllers\\ValoracionesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:13:01.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Usuario.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:47:23.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\ProductoDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\ProductoDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\ProductoDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\ProductoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:02:00.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BdaquaContext.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\BdaquaContext.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\BdaquaContext.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\BdaquaContext.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\BdaquaContext.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAgwIsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:31:56.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Valoracion.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Valoracion.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\Valoracion.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Valoracion.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\Valoracion.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:06:13.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250812181025_nuevaTabla.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250812181025_nuevaTabla.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Migrations\\20250812181025_nuevaTabla.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250812181025_nuevaTabla.cs",
+              "RelativeToolTip": "AquaLifeBack\\Migrations\\20250812181025_nuevaTabla.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:10:27.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductoInsumoDetalleDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\ProductoInsumoDetalleDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\ProductoInsumoDetalleDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\ProductoInsumoDetalleDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\ProductoInsumoDetalleDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:04:14.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductoConInsumosDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\ProductoConInsumosDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\ProductoConInsumosDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\ProductoConInsumosDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\ProductoConInsumosDTO.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:03:45.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductoInsumoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\ProductoInsumoDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\ProductoInsumoDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\ProductoInsumoDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\ProductoInsumoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:03:08.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductoInsumo.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\ProductoInsumo.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\ProductoInsumo.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\ProductoInsumo.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\ProductoInsumo.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:51:45.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Producto.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\Producto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:51:18.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MovimientoInsumoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\MovimientoInsumoDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\MovimientoInsumoDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\MovimientoInsumoDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\MovimientoInsumoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T02:29:56.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MovimientoInsumo.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\MovimientoInsumo.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\MovimientoInsumo.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\MovimientoInsumo.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\MovimientoInsumo.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:50:48.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Inventario.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Inventario.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\Inventario.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Inventario.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\Inventario.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:33:18.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Insumo.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Insumo.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\Insumo.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Insumo.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\Insumo.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:49:45.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DetalleVentaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\DetalleVentaDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\DetalleVentaDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\DetalleVentaDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\DetalleVentaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:10:05.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Venta.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\Venta.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Venta.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\Venta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:53:09.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "VentaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\VentaDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\VentaDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\VentaDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\VentaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:09:28.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DetalleVenta.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DetalleVenta.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DetalleVenta.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DetalleVenta.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DetalleVenta.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:53:35.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Proveedor.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Proveedor.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\Proveedor.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:49:08.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\LoginDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:16:51.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DetalleCompra.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DetalleCompra.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DetalleCompra.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DetalleCompra.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DetalleCompra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:52:45.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Cotizacion.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Cotizacion.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\Cotizacion.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Cotizacion.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\Cotizacion.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:48:20.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Compra.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Compra.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\Compra.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\Compra.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\Compra.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T23:52:09.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProduccionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\ProduccionDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\ProduccionDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\ProduccionDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\ProduccionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:34:08.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DetalleCompraDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\DetalleCompraDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\DetalleCompraDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\DetalleCompraDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\DetalleCompraDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:05:43.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DetalleCompraConNombreDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\DetalleCompraConNombreDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\DetalleCompraConNombreDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\DetalleCompraConNombreDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\DetalleCompraConNombreDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:07:09.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CompraDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\CompraDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\CompraDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\CompraDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\CompraDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:05:11.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CompraConProveedorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\CompraConProveedorDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\CompraConProveedorDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\CompraConProveedorDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\CompraConProveedorDTO.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:06:26.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CompraConDetallesDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\CompraConDetallesDTO.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Models\\DTOs\\CompraConDetallesDTO.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Models\\DTOs\\CompraConDetallesDTO.cs",
+              "RelativeToolTip": "AquaLifeBack\\Models\\DTOs\\CompraConDetallesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:08:47.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20250807105100_inv.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250807105100_inv.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Migrations\\20250807105100_inv.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250807105100_inv.cs",
+              "RelativeToolTip": "AquaLifeBack\\Migrations\\20250807105100_inv.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:51:01.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20250807090022_AddUsuarioIdColumnOnly.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250807090022_AddUsuarioIdColumnOnly.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Migrations\\20250807090022_AddUsuarioIdColumnOnly.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250807090022_AddUsuarioIdColumnOnly.cs",
+              "RelativeToolTip": "AquaLifeBack\\Migrations\\20250807090022_AddUsuarioIdColumnOnly.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:00:27.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20250807065235_campon.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250807065235_campon.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Migrations\\20250807065235_campon.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250807065235_campon.cs",
+              "RelativeToolTip": "AquaLifeBack\\Migrations\\20250807065235_campon.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T06:52:36.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20250807063323_NuevosC.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250807063323_NuevosC.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Migrations\\20250807063323_NuevosC.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250807063323_NuevosC.cs",
+              "RelativeToolTip": "AquaLifeBack\\Migrations\\20250807063323_NuevosC.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T06:33:33.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\appsettings.json",
+              "RelativeDocumentMoniker": "AquaLifeBack\\appsettings.json",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\appsettings.json",
+              "RelativeToolTip": "AquaLifeBack\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-26T00:00:55.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Program.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Program.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Program.cs",
+              "RelativeToolTip": "AquaLifeBack\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T00:00:07.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20250726062723_nueva.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250726062723_nueva.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Migrations\\20250726062723_nueva.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250726062723_nueva.cs",
+              "RelativeToolTip": "AquaLifeBack\\Migrations\\20250726062723_nueva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T06:27:27.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20250726202520_prueba1.cs",
+              "DocumentMoniker": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250726202520_prueba1.cs",
+              "RelativeDocumentMoniker": "AquaLifeBack\\Migrations\\20250726202520_prueba1.cs",
+              "ToolTip": "C:\\Users\\jrday\\source\\repos\\AquaLifeBack\\AquaLifeBack\\Migrations\\20250726202520_prueba1.cs",
+              "RelativeToolTip": "AquaLifeBack\\Migrations\\20250726202520_prueba1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T20:25:33.165Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

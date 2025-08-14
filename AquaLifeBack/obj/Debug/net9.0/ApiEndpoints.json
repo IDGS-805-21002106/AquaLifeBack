@@ -1,0 +1,682 @@
+[
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "AgregarCompra",
+    "RelativePath": "api/Aqua/AgregarCompra",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AquaLifeBack.Models.DTOs.CompraDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "AgregarCotizacion",
+    "RelativePath": "api/Aqua/AgregarCotizacion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cotizacion",
+        "Type": "AquaLifeBack.Models.Cotizacion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "AgregarInsumo",
+    "RelativePath": "api/Aqua/AgregarInsumo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "insumo",
+        "Type": "AquaLifeBack.Models.Insumo",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "AgregarMovimiento",
+    "RelativePath": "api/Aqua/AgregarMovimiento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AquaLifeBack.Models.MovimientoInsumoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "AgregarProducto",
+    "RelativePath": "api/Aqua/AgregarProducto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productoDTO",
+        "Type": "AquaLifeBack.Models.DTOs.ProductoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "AgregarProveedor",
+    "RelativePath": "api/Aqua/AgregarProveedor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "proveedor",
+        "Type": "AquaLifeBack.Models.Proveedor",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "AgregarUsuario",
+    "RelativePath": "api/Aqua/AgregarUsuario",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "usuario",
+        "Type": "AquaLifeBack.Models.Usuario",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "AgregarVenta",
+    "RelativePath": "api/Aqua/AgregarVenta",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AquaLifeBack.Models.DTOs.VentaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ObtenerComprasRealizadas",
+    "RelativePath": "api/Aqua/Dashboard/ComprasRealizadas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ObtenerCotizacionesPendientes",
+    "RelativePath": "api/Aqua/Dashboard/CotizacionesPendientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ObtenerGananciasNetas",
+    "RelativePath": "api/Aqua/Dashboard/GananciasNetas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ObtenerProductosEnStock",
+    "RelativePath": "api/Aqua/Dashboard/ProductosEnStock",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ObtenerVentasDelMes",
+    "RelativePath": "api/Aqua/Dashboard/VentasMes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "EliminarCompra",
+    "RelativePath": "api/Aqua/EliminarCompra/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "EliminarCotizacion",
+    "RelativePath": "api/Aqua/EliminarCotizacion/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "EliminarInsumo",
+    "RelativePath": "api/Aqua/EliminarInsumo/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "EliminarProducto",
+    "RelativePath": "api/Aqua/EliminarProducto/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "EliminarProveedor",
+    "RelativePath": "api/Aqua/EliminarProveedor/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "EliminarUsuario",
+    "RelativePath": "api/Aqua/EliminarUsuario/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "EliminarVenta",
+    "RelativePath": "api/Aqua/EliminarVenta/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ListaCompras",
+    "RelativePath": "api/Aqua/ListaCompras",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ListaCotizaciones",
+    "RelativePath": "api/Aqua/ListaCotizaciones",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ListaInsumos",
+    "RelativePath": "api/Aqua/ListaInsumos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ObtenerInventario",
+    "RelativePath": "api/Aqua/ListaInventario",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ListaProductos",
+    "RelativePath": "api/Aqua/ListaProductos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ListaProveedores",
+    "RelativePath": "api/Aqua/ListaProveedores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ListaUsuarios",
+    "RelativePath": "api/Aqua/ListaUsuarios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ListaVentas",
+    "RelativePath": "api/Aqua/ListaVentas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ModificarCompra",
+    "RelativePath": "api/Aqua/ModificarCompra/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "AquaLifeBack.Models.DTOs.CompraDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ModificarCotizacion",
+    "RelativePath": "api/Aqua/ModificarCotizacion/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "cotizacion",
+        "Type": "AquaLifeBack.Models.Cotizacion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ModificarInsumo",
+    "RelativePath": "api/Aqua/ModificarInsumo/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "insumo",
+        "Type": "AquaLifeBack.Models.Insumo",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ModificarProducto",
+    "RelativePath": "api/Aqua/ModificarProducto/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "producto",
+        "Type": "AquaLifeBack.Models.Producto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ModificarProveedor",
+    "RelativePath": "api/Aqua/ModificarProveedor/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "proveedor",
+        "Type": "AquaLifeBack.Models.Proveedor",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ModificarUsuario",
+    "RelativePath": "api/Aqua/ModificarUsuario/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "usuario",
+        "Type": "AquaLifeBack.Models.Usuario",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ObtenerUsuarioPorCorreo",
+    "RelativePath": "api/Aqua/ObtenerUsuarioPorCorreo/{correo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "correo",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "ProducirProducto",
+    "RelativePath": "api/Aqua/ProducirProducto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AquaLifeBack.Models.DTOs.ProduccionDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.AquaController",
+    "Method": "GetCotizacionesPorUsuario",
+    "RelativePath": "api/Aqua/Usuario/{usuarioId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "usuarioId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AquaLifeBack.Models.LoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AuthController",
+    "Method": "Registrar",
+    "RelativePath": "api/Auth/Registrar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nuevoUsuario",
+        "Type": "AquaLifeBack.Models.Usuario",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.CotizacionController",
+    "Method": "EnviarCorreoCotizacion",
+    "RelativePath": "api/Cotizacion/EnviarCorreoCotizacion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AquaLifeBack.Controllers.CorreoCotizacionDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.ValoracionesController",
+    "Method": "PostValoracion",
+    "RelativePath": "api/Valoraciones",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "valoracion",
+        "Type": "AquaLifeBack.Models.Valoracion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.ValoracionesController",
+    "Method": "DeleteValoracion",
+    "RelativePath": "api/Valoraciones/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.ValoracionesController",
+    "Method": "AprobarValoracion",
+    "RelativePath": "api/Valoraciones/Aprobar/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.ValoracionesController",
+    "Method": "GetValoracionesPendientes",
+    "RelativePath": "api/Valoraciones/Pendientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[AquaLifeBack.Models.Valoracion, AquaLifeBack, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "AquaLifeBack.Controllers.ValoracionesController",
+    "Method": "GetValoracionesPublicas",
+    "RelativePath": "api/Valoraciones/Publicas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[AquaLifeBack.Models.Valoracion, AquaLifeBack, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
